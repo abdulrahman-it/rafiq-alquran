@@ -1,0 +1,8 @@
+{
+  "name": "Remix: رفيق القرآن",
+  "description": "تطبيق إسلامي متميز لقراءة القرآن الكريم، الأذكار، الأدعية والسبحة الإلكترونية بتصميم فريد وأداء سريع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
